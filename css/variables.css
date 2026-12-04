@@ -1,0 +1,9 @@
+/* Paleta da Gleyce: azul-noite das artes */
+:root {
+  --brand: #2e3150; --brand-strong: #272943; --brand-deep: #1e2035; --gold: #ecebf3; --accent: #8c8e9f; --wine: #0d0e16; --wine-deep: #090a10;
+  --bg-1: #fcfbfd; --bg-2: #f6f6fa; --bg-3: #f0eff5; --bg-4: #272943; --bg-5: #22243b; --bg-6: #1e2035; --bg-7: #171828;
+  --text: #1d1d22; --text-muted: #4b4c54; --text-on-dark: #fbf8f6; --text-on-dark-muted: #f2f1f7; --line: #f6f5f9;
+  --font-title: 'Playfair Display', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}
